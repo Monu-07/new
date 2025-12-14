@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificate Verification System Mockup</title>
+    <link rel="stylesheet" href="styles.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1>Educational Certificate Verification</h1>
+        </header>
+
+        <main id="screen-container">
+            <section id="login-screen" class="screen active">
+                <h2>LOGIN</h2>
+
+                <form id="login-form">
+                    <div class="input-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" placeholder="Enter email" required>
+                    </div>
+                    <div class="input-group">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" placeholder="Enter password" required>
+                    </div>
+                    <button class="btn primary">LOG IN</button>
+                    <a href="#" class="forgot-password">Forgot password?</a>
+                    
+                    <div class="divider">OR</div>
+                    <button id="register-toggle" class="btn secondary">Register an Account</button>
+                </form>
+
+                <form id="register-form" class="hidden">
+                    <div class="input-group">
+                        <i class="fas fa-user"></i>
+                        <input type="text" placeholder="Full Name" required>
+                    </div>
+                    <div class="input-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" placeholder="Enter email" required>
+                    </div>
+                    <div class="input-group">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" placeholder="Create password" required>
+                    </div>
+                    <div class="input-group">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" placeholder="Confirm password" required>
+                    </div>
+                    <button class="btn primary">REGISTER ACCOUNT</button>
+
+                    <div class="divider">OR</div>
+                    <button id="login-toggle" class="btn secondary">Back to Login</button>
+                </form>
+            </section>
+
+            <section id="home-screen" class="screen hidden">
+                <h2>Welcome, User!</h2>
+                <div class="dashboard-grid">
+                    <div class="card action-card">
+                        <i class="fas fa-qrcode"></i>
+                        <p>QR Scanner</p>
+                    </div>
+                    <div class="card action-card">
+                        <i class="fas fa-upload"></i>
+                        <p>Upload Certificate</p>
+                    </div>
+                    <div class="card action-card">
+                        <i class="fas fa-file-alt"></i>
+                        <p>Saved Certificates</p>
+                    </div>
+                    <div class="card action-card">
+                        <i class="fas fa-user-circle"></i>
+                        <p>Profile</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="details-screen" class="screen hidden">
+                <div class="screen-header">
+                    <button id="back-to-home" class="back-btn"><i class="fas fa-arrow-left"></i></button>
+                    <h2>CERTIFICATE DETAILS</h2>
+                </div>
+
+                <div class="certificate-details">
+                    <p><strong>NAME:</strong> [User Name]</p>
+                    <p><strong>COURSE:</strong> B.Tech - Computer Science</p>
+                    <p><strong>INSTITUTION:</strong> University of Tech</p>
+                    <p><strong>ISSUE DATE:</strong> 01/01/2024</p>
+                    <p class="status-valid">VERIFIED & VALID</p>
+                </div>
+                <button class="btn primary">DOWNLOAD CERTIFICATE</button>
+            </section>
+        </main>
+
+        <nav class="bottom-nav">
+            <a href="#home" class="nav-item active"><i class="fas fa-home"></i><span>Home</span></a>
+            <a href="#scan" class="nav-item"><i class="fas fa-qrcode"></i><span>Scan</span></a>
+            <a href="#upload" class="nav-item"><i class="fas fa-upload"></i><span>Upload</span></a>
+            <a href="#profile" class="nav-item"><i class="fas fa-user"></i><span>Profile</span></a>
+        </nav>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

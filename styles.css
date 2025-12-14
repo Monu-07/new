@@ -1,0 +1,272 @@
+/* General Setup */
+body {
+    font-family: sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.app-container {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px; /* Typical mobile width */
+    min-height: 700px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+/* Header */
+header {
+    background-color: #4CAF50; /* Verification green */
+    color: white;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.2em;
+}
+
+/* Main Screen Area */
+main {
+    flex-grow: 1;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.screen {
+    padding: 0;
+    animation: fadeIn 0.5s ease-out;
+}
+
+.hidden {
+    display: none !important; /* Use !important to ensure form hiding works reliably */
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Screen Header (for Back Button) */
+.screen-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.screen-header h2 {
+    margin: 0;
+    flex-grow: 1;
+    text-align: center;
+    /* Adjust position to center it despite the button */
+    padding-left: 30px; 
+}
+
+.back-btn {
+    background: none;
+    border: none;
+    font-size: 1.5em;
+    color: #333; 
+    cursor: pointer;
+    position: absolute;
+    left: 0;
+    padding: 0;
+    line-height: 1;
+}
+
+.back-btn:hover {
+    color: #4CAF50;
+}
+
+/* Login/Form Styles */
+#login-screen h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.input-group i {
+    margin-right: 10px;
+    color: #4CAF50;
+}
+
+.input-group input {
+    border: none;
+    flex-grow: 1;
+    padding: 5px 0;
+    outline: none;
+    font-size: 1em;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+.btn.primary {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.btn.primary:hover {
+    background-color: #45a049;
+}
+
+.btn.secondary {
+    background-color: #f0f0f0;
+    color: #333;
+    border: 1px solid #ddd;
+    margin-top: 5px;
+}
+
+.btn.secondary:hover {
+    background-color: #e0e0e0;
+}
+
+.forgot-password {
+    display: block;
+    text-align: right;
+    margin-top: 10px;
+    color: #666;
+    text-decoration: none;
+    font-size: 0.9em;
+}
+
+.divider {
+    text-align: center;
+    margin: 20px 0;
+    color: #aaa;
+    position: relative;
+}
+
+.divider::before, .divider::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: 40%;
+    height: 1px;
+    background: #eee;
+}
+
+.divider::before {
+    left: 0;
+}
+
+.divider::after {
+    right: 0;
+}
+
+/* Home Screen (Dashboard) Styles */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.card {
+    background-color: #f9f9f9;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s;
+}
+
+.action-card:hover {
+    transform: translateY(-3px);
+    border-color: #4CAF50;
+}
+
+.card i {
+    font-size: 3em;
+    color: #4CAF50;
+    margin-bottom: 10px;
+}
+
+.card p {
+    margin: 0;
+    font-weight: 500;
+    color: #333;
+}
+
+/* Certificate Details Screen Styles */
+.certificate-details {
+    background-color: #e8f5e9; /* Light green background */
+    border: 1px solid #c8e6c9;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.certificate-details p {
+    margin: 5px 0;
+    line-height: 1.5;
+}
+
+.status-valid {
+    color: #2e7d32;
+    font-weight: bold;
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px solid #c8e6c9;
+    text-align: center;
+}
+
+/* Bottom Navigation */
+.bottom-nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: white;
+    border-top: 1px solid #eee;
+    padding: 10px 0;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: #666;
+    font-size: 0.75em;
+    padding: 5px;
+}
+
+.nav-item i {
+    font-size: 1.5em;
+    margin-bottom: 2px;
+}
+
+.nav-item.active {
+    color: #4CAF50;
+}
